@@ -45,11 +45,12 @@ You can revoke access in Picmim's connected-app/authorization controls; workspac
 
 ## Skills
 
-`skills/` holds seven [Agent Skills](https://agentskills.io) that teach an agent Picmim's rules for its MCP tools. Each folder is a `SKILL.md` plus optional `references/`, and every skill opens with the same ground rules, so each one is safe on its own.
+`skills/` holds eight [Agent Skills](https://agentskills.io) that teach an agent Picmim's rules for its MCP tools. Each folder is a `SKILL.md` plus optional `references/`, and every skill opens with the same ground rules, so each one is safe on its own.
 
 | Skill | Use it when the agent… |
 | --- | --- |
 | `picmim-essentials` | uses any Picmim tool: workspace and account discovery, capabilities, recovery, settings changes. |
+| `picmim-market-my-business` | is asked to plan, draft or schedule posts, or to do someone's social media: it plans the posts itself, uses the library before paid images, drafts them all, schedules only what the user approves and reads the results next session. |
 | `picmim-posts` | creates, edits, schedules, publishes, approves, cancels, duplicates, or deletes posts. |
 | `picmim-captions` | writes or edits a caption, hook, hashtags, or on-image text. |
 | `picmim-visuals` | finds, imports, uploads, generates, or edits media. |

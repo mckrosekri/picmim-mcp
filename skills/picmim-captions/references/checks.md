@@ -1,6 +1,6 @@
 # Picmim caption checks
 
-Picmim checks every caption it writes for a plan. Hold your own captions to the same bar.
+Picmim holds the captions Pim writes to this bar. Hold your own captions to it too.
 
 ## Hard checks (a caption that fails is not ready)
 
@@ -15,7 +15,7 @@ Picmim checks every caption it writes for a plan. Hold your own captions to the 
 
 - A weak first line: a label, a greeting, a service name or a vague benefit instead of a hook.
 - One long block of text with no line breaks.
-- The same opening as a neighbouring post in the same week or plan.
+- The same opening as a neighbouring post in the same week.
 - Thin detail: nothing specific to this business.
 - A quote or customer story that isn't saved anywhere in the brand profile.
 - A phrase from the generic or corporate lists.
