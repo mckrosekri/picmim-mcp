@@ -2,7 +2,7 @@
 
 ## The scene
 
-Image tools take a structured `scene`, never a free-text prompt.
+`generate_image`, `edit_image` and `generate_image_variation` take a structured `scene`. Only `generate_image_from_prompt` takes a free-text prompt.
 
 | Field | What to put in it |
 | --- | --- |
@@ -56,4 +56,4 @@ Never say you looked at their profile unless a tool returned its images.
 
 ## Library housekeeping
 
-`create_folder`, `move_media_to_folder`, `create_tag` and `assign_tags_to_media` organise the library. `assign_tags_to_media` replaces a picture's tags rather than adding to them, so send the full set. `show_media` shows one library image again without spending credits.
+Folders and tags are the user's way of arranging the library. Filter `find_library_assets` by an existing folder or tag whenever it helps. Where `create_folder`, `move_media_to_folder`, `create_tag` and `assign_tags_to_media` are listed, use them only when the user asks; `assign_tags_to_media` replaces a picture's tags rather than adding to them, so send the full set. Elsewhere the user arranges them in Picmim's Media Library. `show_media` shows one library image again without spending credits.
