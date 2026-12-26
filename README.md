@@ -1,6 +1,14 @@
-# Picmim for Grok Build
+# Picmim: social media MCP server
 
-Picmim is a hosted MCP integration for planning, drafting, scheduling, publishing, and analyzing social-media content in Picmim workspaces. This repository is a small, cross-client plugin package: it contains Grok Build and Claude Code metadata, Picmim's agent skills, public documentation, and checks. It does **not** contain the Picmim SaaS, OAuth credentials, social-network credentials, installers, lifecycle hooks, or a local MCP server.
+Picmim is a hosted MCP server that lets your AI agent create, schedule and measure social media posts. Connect Claude, Claude Code, Cursor, Codex, Grok Build or another client that supports remote MCP, using one URL:
+
+```text
+https://picmim.com/mcp
+```
+
+Sign in to Picmim when your client asks. There is nothing to install or host. [Start free](https://picmim.com/agents) or follow the [setup steps for your client](https://picmim.com/mcp-clients.md).
+
+This repository holds the setup files, Picmim's agent skills, public documentation and checks. It does **not** contain the Picmim application, OAuth credentials, social-network credentials, installers, lifecycle hooks, or a local MCP server.
 
 ## Install in Grok Build
 
